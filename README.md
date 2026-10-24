@@ -93,3 +93,7 @@ supabase/schema.sql     production pgvector store (optional)
 ```
 
 Built as a portfolio-ready demo of a real RAG pipeline.
+
+---
+
+Built by **Adel Atya**, AI engineer: AI voice agents, agentic systems and automation for businesses. [adelatya.com](https://adelatya.com)
