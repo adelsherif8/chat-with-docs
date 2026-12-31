@@ -1,5 +1,5 @@
 import { NextRequest } from "next/server";
-import { openai, CHAT_MODEL } from "@/lib/openai";
+import { openai, CHAT_MODEL, NO_REASONING } from "@/lib/openai";
 import { embedOne } from "@/lib/embeddings";
 import { matchChunks } from "@/lib/store";
 
@@ -75,6 +75,7 @@ export async function POST(req: NextRequest) {
         const completion = await openai().chat.completions.create({
           model: CHAT_MODEL,
           stream: true,
+          ...NO_REASONING,
           temperature: 0.2,
           messages: [
             { role: "system", content: SYSTEM_PROMPT },
